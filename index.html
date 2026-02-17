@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>简易导航站</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>常用导航</h1>
+        <p>快速搜索并访问你常用的网站</p>
+      </header>
+
+      <section class="search-panel">
+        <label for="searchInput">搜索站点</label>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="输入名称或描述，例如：视频、文档、学习"
+          autocomplete="off"
+        />
+      </section>
+
+      <section>
+        <ul id="siteList" class="site-list" aria-live="polite"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
